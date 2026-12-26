@@ -1,7 +1,5 @@
-# Idle Tycoon Farm (web preview)
+# Little Routes: Farm Tycoon (web preview)
 
-Work-in-progress web preview of Idle Tycoon Farm by RosenPlay. Build output only, no source.
+WIP web preview of Little Routes: Farm Tycoon by RosenPlay. Sandbox build: no ads, no purchases.
 
-- Sandbox shop only: no real purchases.
-- No ads on web.
-- Art credit: AI-assisted art, RosenPlay.
+Art credit: AI-assisted art, RosenPlay.
